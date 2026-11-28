@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0b0614">
+  <title>Urban Giveaway</title>
+  <link rel="preload" href="fonts/unbounded-cyrillic-800.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/golos-cyrillic-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/hero.webp" as="image" fetchpriority="high">
+  <!-- ?v=… сервер заменяет на время изменения файла (сброс кэша Telegram) -->
+  <link rel="stylesheet" href="style.css?v=1795875773">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <!-- фон: градиент + два мягких неоновых пятна -->
+  <div class="bg" aria-hidden="true"><i class="orb orb-a"></i><i class="orb orb-b"></i></div>
+
+  <main id="app" aria-live="polite">
+    <!-- скелетон: виден сразу, пока грузятся данные -->
+    <div class="screen skeleton" aria-label="Загрузка">
+      <div class="sk sk-hero"></div>
+      <div class="sk sk-line w70"></div>
+      <div class="sk sk-line w45"></div>
+      <div class="sk-row"><div class="sk sk-stat"></div><div class="sk sk-stat"></div></div>
+      <div class="sk sk-line w100 tall"></div>
+      <div class="sk sk-btn"></div>
+    </div>
+  </main>
+
+  <canvas id="confetti" aria-hidden="true"></canvas>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <script src="config.js?v=1795875773"></script>
+  <script src="app.js?v=1795875773"></script>
+</body>
+</html>
